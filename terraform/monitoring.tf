@@ -1,7 +1,7 @@
 variable "alert_email" {
-  description = "Email address that receives CloudWatch alarm notifications"
+  description = "Personal Email address that receives CloudWatch alarm notifications"
   type        = string
-  default     = "choudharytm@rknec.edu"
+  default     = "tanaychoudhary30@gmail.com"
 }
 
 resource "aws_sns_topic" "alerts" {
